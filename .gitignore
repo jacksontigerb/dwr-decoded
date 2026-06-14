@@ -2,3 +2,8 @@
 backup-v0/
 .claude-flow/
 .impeccable/
+
+# dev-only: source PNGs for the story frames (live site uses the optimised .jpg)
+assets/story/_src/
+# editor backups, never publish
+*.backup-*.html
