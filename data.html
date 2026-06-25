@@ -25,9 +25,7 @@
       </a>
       <ul class="nav-links">
         <li><a href="index.html#concept">Concept</a></li>
-        <li><a href="index.html#chemistry">Chemistry</a></li>
-        <li><a href="index.html#methods">Methods</a></li>
-        <li><a href="data.html" aria-current="page">Lab notebook</a></li>
+        <li><a href="data.html" aria-current="page">Lab</a></li>
         <li><a href="finisterre.html">Finisterre</a></li>
       </ul>
     </div>
@@ -70,10 +68,19 @@
       </div>
       <p style="max-width: 65ch;">The coating only counts if the right chemistry sits at the surface and no fluorine is doing the work. ATR-FTIR identifies the organic groups of the siloxane-stearyl acrylate network, the long C-H stretches of the stearyl chains and the Si-O-Si backbone, while XPS reads the outermost surface elements directly, confirming silicon and titanium are present and fluorine is absent. XRD checks that the TiO₂ is in the anatase phase.</p>
       <p style="max-width: 65ch;" class="muted">Caveats, because they matter: band assignments are being cross-checked against uncoated controls, peak intensities are not yet quantified, and surface-sensitive XPS is read alongside the bulk methods rather than on its own.</p>
-      <!-- Drop in the exported figure, e.g. ftir_coated_vs_uncoated.png -->
-      <div class="fig-slot" style="margin-top: 2rem;">
-        figure slot · ATR-FTIR, coated vs uncoated cotton (siloxane and stearyl bands)
-      </div>
+
+      <figure class="lab-figure reveal">
+        <span class="prelim">Preliminary · 11 Jun 2026</span>
+        <div class="frame">
+          <img src="assets/img/chart-ftir.svg" width="880" height="460"
+               alt="ATR-FTIR transmittance spectra of the coating cured at 100, 110 and 130 degrees Celsius, plotted against wavenumber from 4000 to 400 inverse centimetres. The three spectra nearly overlap, sharing a broad band near 3300, C-H stretches near 2900, a strong carbonyl dip near 1700 and a busy fingerprint region below 1500." loading="lazy" />
+        </div>
+        <figcaption>
+          <span class="lead">Tracking the cure by infrared.</span>
+          ATR-FTIR of the coating cured at three temperatures. The same signature appears each time: the broad O-H region near 3300, the stearyl C-H stretches near 2900, the acrylate carbonyl near 1700, and the Si-O backbone in the fingerprint region. They sit almost on top of each other, an early sign the network forms cleanly across this cure window rather than needing the hottest setting. Peak assignments and coated-versus-uncoated overlays are still being finalised.
+          <span class="src">ATR-FTIR, %T vs wavenumber · cure at 100 / 110 / 130 °C · preliminary, not final</span>
+        </figcaption>
+      </figure>
     </section>
 
     <section class="section wrap reveal" aria-labelledby="progress-h">
@@ -82,9 +89,9 @@
       </div>
       <div class="card-grid">
         <div class="card wide tinted">
-          <span class="status">next up</span>
+          <span class="status">preliminary in</span>
           <h3>Contact angle, hysteresis and roll-off</h3>
-          <p>The core wetting run across coated and control fabrics. The ideal is a superhydrophobic, Cassie-Baxter surface above 150°, matching Zhang et al., though 130° and above is still a solid pass within a 10-week scope. Low hysteresis and a low roll-off angle matter just as much, held after repeated wash cycles.</p>
+          <p>The first wetting run is done: the coated fabric holds a droplet at around 130° while the untreated control soaks in, a clear early gap (<a href="finisterre.html#found-h">see the curve on the Finisterre page</a>). The ideal is a superhydrophobic, Cassie-Baxter surface above 150°, matching Zhang et al., though 130° and above is a solid pass within a 10-week scope. Hysteresis, roll-off and repeats, held after wash cycles, are what turn this from preliminary into a result.</p>
         </div>
         <div class="card">
           <span class="status">in progress</span>
@@ -105,7 +112,7 @@
     </section>
 
     <section class="wrap" style="padding-bottom: 2rem;">
-      <p><a href="index.html#chemistry">Back to the chemistry walk-through</a></p>
+      <p><a href="index.html#concept">Back to the concept</a></p>
     </section>
 
   </main>

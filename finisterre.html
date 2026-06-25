@@ -26,9 +26,7 @@
       </a>
       <ul class="nav-links">
         <li><a href="index.html#concept">Concept</a></li>
-        <li><a href="index.html#chemistry">Chemistry</a></li>
-        <li><a href="index.html#methods">Methods</a></li>
-        <li><a href="data.html">Lab notebook</a></li>
+        <li><a href="data.html">Lab</a></li>
         <li><a href="finisterre.html" aria-current="page">Finisterre</a></li>
       </ul>
     </div>
@@ -42,8 +40,8 @@
         <p class="lede">Alongside the core project, I worked with Finisterre, the Cornish outdoor brand, to characterise a set of their fabrics. This page is what I set out to measure, and what I have found so far.</p>
       </div>
       <div class="status-panel" style="max-width: 720px;">
-        <p><strong>Where things stand.</strong> The fabrics are in. Baseline characterisation comes first, so every later comparison has an honest starting point, then the coated comparisons follow. The results below fill in as I run them, so treat anything unmarked as still in progress.</p>
-        <span class="updated">last updated 14 June 2026</span>
+        <p><strong>Where things stand.</strong> The fabrics are in, and the first coated swatches have been measured. Baseline and early coated results are below as preliminary single-session data; the wash-durability comparisons, the ones that decide whether this is real, are still to come.</p>
+        <span class="updated">last updated 26 June 2026</span>
       </div>
     </header>
 
@@ -79,18 +77,67 @@
     <section class="section wrap reveal" aria-labelledby="found-h">
       <div class="section-head">
         <h2 id="found-h">What I have found so far</h2>
-        <p class="lede">Honest status, updated as the work runs. The coated and wash-durability comparisons are still to come.</p>
+        <p class="lede">First preliminary results are in. These are early single-session measurements, not final numbers, but they already show the coating doing its job.</p>
       </div>
-      <div class="card-grid">
-        <div class="card">
-          <span class="status">in progress</span>
-          <h3>Baseline characterisation</h3>
-          <p>Recording each fabric as supplied: its untreated contact angle, surface chemistry and morphology, so the coated results have a clean reference. <!-- TODO-RESULT: drop in baseline findings as they land --></p>
+
+      <!-- ===== Preliminary WCA result (real data, F-DWR vs F-U) ===== -->
+      <figure class="lab-figure reveal">
+        <span class="prelim">Preliminary · 26 Jun 2026</span>
+        <div class="frame">
+          <img src="assets/img/chart-wca.svg" width="880" height="500"
+               alt="Water contact angle over time. The coated Finisterre fabric holds a droplet at roughly 130 degrees for the full measurement, while on the untreated control the droplet soaks in and the angle falls from about 95 degrees toward 30 degrees within seconds." loading="lazy" />
         </div>
-        <div class="card">
-          <span class="status">queued</span>
+        <figcaption>
+          <span class="lead">The coated fabric holds a high contact angle; the untreated control lets the drop soak in.</span>
+          On the coated Finisterre fabric a water droplet stays beaded at around 130° for the whole measurement. On the untreated control the same drop wets the fibres and the angle collapses within seconds. That gap is the coating working. It sits below the 150° superhydrophobic ideal, which is expected this early, and the headline I care about, durability after washing, is still to come.
+          <span class="src">Goniometer, average of left and right angle, lightly smoothed · coated n=2, control n=3 · single session, not final</span>
+        </figcaption>
+      </figure>
+
+      <!-- ===== Before / after the drop ===== -->
+      <figure class="lab-figure reveal">
+        <div class="ba-grid">
+          <figure>
+            <img src="assets/img/droplet-untreated.jpg" width="1300" height="731" loading="lazy"
+                 alt="A water droplet spreading flat and soaking into untreated Finisterre cotton." />
+            <figcaption><span class="tag">Untreated</span> · the drop spreads and soaks in</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/droplet-coated.jpg" width="1300" height="731" loading="lazy"
+                 alt="A water droplet beading up as a near sphere on the coated Finisterre fabric." />
+            <figcaption><span class="tag">Coated</span> · the drop beads and sits up</figcaption>
+          </figure>
+        </div>
+        <figcaption style="margin-top:0.9rem; font-size:0.95rem; color:var(--ink-soft);">The same test, side by side: a droplet placed on each swatch.</figcaption>
+      </figure>
+
+      <!-- ===== Before / after SEM ===== -->
+      <figure class="lab-figure reveal">
+        <div class="ba-grid">
+          <figure>
+            <img src="assets/img/sem-finisterre-untreated.jpg" width="1400" height="1050" loading="lazy"
+                 alt="Scanning electron micrograph of untreated Finisterre fabric at 100x: clean, smooth fibres." />
+            <figcaption><span class="tag">Untreated</span> · bare fibres, SEM ×100</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/sem-finisterre-coated.jpg" width="1400" height="1050" loading="lazy"
+                 alt="Scanning electron micrograph of coated Finisterre fabric at 100x: fibres carrying a particulate coating." />
+            <figcaption><span class="tag">Coated</span> · fibres carrying the coating, SEM ×100</figcaption>
+          </figure>
+        </div>
+        <figcaption style="margin-top:0.9rem; font-size:0.95rem; color:var(--ink-soft);">SEM shows the coating sitting across the fibres rather than just pooling between them. Higher-magnification and elemental mapping come next.</figcaption>
+      </figure>
+
+      <div class="card-grid" style="margin-top:2.5rem;">
+        <div class="card tinted">
+          <span class="status">preliminary in</span>
+          <h3>Baseline characterisation</h3>
+          <p>Each fabric recorded as supplied, untreated contact angle, surface chemistry and morphology, so the coated results have a clean reference. The control wetting curve above is the first of these.</p>
+        </div>
+        <div class="card tinted">
+          <span class="status">preliminary in</span>
           <h3>Coated performance</h3>
-          <p>Contact angle, hysteresis and roll-off on the coated fabrics against their own baselines. Numbers go here once measured.</p>
+          <p>First coated contact-angle run shows a clear, sustained gap over the control. Hysteresis, roll-off and repeats across more fabrics follow, before any of it is called final.</p>
         </div>
         <div class="card wide">
           <span class="status">queued</span>
